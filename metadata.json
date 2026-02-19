@@ -1,0 +1,7 @@
+{
+  "name": "PolyTemp Tracker",
+  "description": "High-precision temperature aggregation tool for Polymarket weather contracts, tracking Heathrow, DFW, and Miami Intl airports with multi-source validation.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
